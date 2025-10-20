@@ -88,9 +88,7 @@ class SoundManager(private val context: Context) {
     }
 }
 
-// ==================================================
-// ACCELEROMETER MANAGER - Maneja el sensor de movimiento
-// ==================================================
+// Acelerometro
 
 class AccelerometerManager(
     private val context: Context,
@@ -132,10 +130,6 @@ class AccelerometerManager(
 
     override fun onAccuracyChanged(sensor: Sensor?, accuracy: Int) {}
 }
-
-// ==================================================
-// PANTALLAS DE LA UI
-// ==================================================
 
 @Composable
 fun ColorSelectionScreen(
@@ -313,10 +307,6 @@ fun SaberScreen(
     }
 }
 
-// ==================================================
-// ACTIVIDAD PRINCIPAL
-// ==================================================
-
 class MainActivity : ComponentActivity() {
 
     private lateinit var soundManager: SoundManager
@@ -392,10 +382,6 @@ class MainActivity : ComponentActivity() {
         soundManager.release()
     }
 }
-
-// ==================================================
-// APP PRINCIPAL
-// ==================================================
 
 @Composable
 fun AppTheme(content: @Composable () -> Unit) {
